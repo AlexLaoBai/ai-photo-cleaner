@@ -1,0 +1,26 @@
+# AI Photo Cleaner 配置
+
+# 扫描配置
+scan:
+  recursive: true
+  extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".heic"
+    - ".webp"
+    - ".bmp"
+    - ".tiff"
+    - ".gif"
+
+# 检测配置
+detection:
+  threshold: 0.85        # 相似度阈值 (0-1)
+  hash_threshold: 5      # 哈希距离阈值
+  use_ai_model: true     # 是否使用 AI 模型增强
+
+# 清理配置
+cleanup:
+  move_to_trash: true    # 移动到回收站
+  backup_before_delete: true
+  confirm_before_delete: true
